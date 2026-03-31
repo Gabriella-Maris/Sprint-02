@@ -39,7 +39,7 @@ body{
     color: white;
 }
 
-.login{
+.cadastro{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -116,4 +116,10 @@ body{
     margin-top: -75px;
     justify-content: flex-start;
     
+}
+
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

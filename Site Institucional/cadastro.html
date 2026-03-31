@@ -15,12 +15,12 @@
 
         <div class="rotas">
             <a href="">Simulador Financeiro</a>
-            <a href="">Cadastro</a>
-            <a href="">Login</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="login.html">Login</a>
         </div>
     </div>
 
-    <div class="login">
+    <div class="cadastro">
         <div class="container">
             <div class="titulo">
                 <h2>Conte conosco <br> para uma <br> experiência <br> incrível.</h2>
@@ -103,7 +103,7 @@
 
         if (numNome) {
             mensagem.innerHTML = `<span style="color: red;">Nome inválido!</span>`
-        } else if (senha !== 'Usuario123') {
+        } else if (senha !== 'Stratify') {
             mensagem.innerHTML = `<span style="color: red;">Senha inválida!</span>`;
         } else if (!tem_arroba || !termina_com_sptech) {
             mensagem.innerHTML = `<span style="color: red;">E-mail inválido</span>`;
